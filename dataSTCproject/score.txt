@@ -1,0 +1,16 @@
+ekoc, level1, 30
+ekoc, level2, -5
+ekoc, level1, 10
+ekoc, level2, -10
+bekyz, level1, 10
+bekyz, level2, 20
+bekyz, level1, 5
+ggunes, level1, 15
+ekoc, level1, -5
+ekoc, level2, 10
+oburuk, level1, -20
+oburuk, level2, 0
+egls, level1, 10
+egls, level2, 5
+eren, level1, 30
+eren, level2, -5
